@@ -1,0 +1,3 @@
+overall_score,run,method,event_sensitivity,event_fp_per_24h,sample_sensitivity,event_f1,sample_f1
+75.11,PCA,boopi,0.8,2.0,0.75,0.65,
+70.04,VAE,composite,0.9,6.0,0.8,,

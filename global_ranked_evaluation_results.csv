@@ -1,0 +1,15 @@
+overall_score,model,features,method,source_folder,event_sensitivity,event_fp_per_24h,sample_sensitivity,event_f1
+58.24,article,personalized_article_dt_df_feature_vae_lstm_ablation,trimmed_boxplot_upper,features__full__article_dt_df__p5__sw3,0.8704,140.4756,0.736,0.0372
+56.03,article,personalized_article_dt_df_feature_vae_lstm_ablation,mad_upper,features__full__article_dt_df__p5__sw3,0.8287,134.8818,0.7299,0.0366
+55.94,article,personalized_article_dt_df_feature_vae_lstm_ablation,boxplot_upper,features__full__article_dt_df__p5__sw3,0.8287,132.7078,0.7252,0.0368
+55.94,article,personalized_article_dt_df_feature_vae_lstm_ablation,bootstrap_boxplot_upper,features__full__article_dt_df__p5__sw3,0.8287,132.7078,0.7252,0.0368
+45.72,article,personalized_article_dt_df_feature_vae_lstm_ablation,trimmed_boopi_upper,features__full__article_dt_df__p5__sw3,0.713,59.9825,0.5034,0.0762
+45.68,article,personalized_article_dt_df_feature_vae_lstm_ablation,article_p98,features__full__article_dt_df__p5__sw3,0.713,58.0795,0.5013,0.0795
+43.99,article,personalized_article_dt_df_feature_vae_lstm_ablation,train_active_time_upper,features__full__article_dt_df__p5__sw3,0.713,54.7987,0.4169,0.1004
+22.95,article,personalized_article_dt_df_feature_vae_lstm_ablation,fp_target_composite_upper,features__full__article_dt_df__p5__sw3,0.2917,9.5539,0.1965,0.2321
+22.95,article,personalized_article_dt_df_feature_vae_lstm_ablation,boopi_upper,features__full__article_dt_df__p5__sw3,0.2917,9.5539,0.1965,0.2321
+22.14,article,personalized_article_dt_df_feature_vae_lstm_ablation,empirical_upper,features__full__article_dt_df__p5__sw3,0.2917,11.0514,0.2131,0.2309
+22.03,article,personalized_article_dt_df_feature_vae_lstm_ablation,bootstrap_upper,features__full__article_dt_df__p5__sw3,0.2917,11.2514,0.2142,0.2309
+21.3,article,personalized_article_dt_df_feature_vae_lstm_ablation,train_event_rate_upper,features__full__article_dt_df__p5__sw3,0.3241,23.0732,0.2401,0.0889
+21.3,article,personalized_article_dt_df_feature_vae_lstm_ablation,train_composite_alarm_upper,features__full__article_dt_df__p5__sw3,0.3241,23.0732,0.2401,0.0889
+17.41,article,personalized_article_dt_df_feature_vae_lstm_ablation,bootstrap_composite_alarm_upper,features__full__article_dt_df__p5__sw3,0.2546,16.0097,0.1727,0.1944

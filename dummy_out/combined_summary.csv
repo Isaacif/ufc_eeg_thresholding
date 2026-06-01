@@ -1,0 +1,8 @@
+run,method,metric,mean
+PCA,boopi,event_sensitivity,0.8
+PCA,boopi,event_fp_per_24h,2.0
+PCA,boopi,sample_sensitivity,0.75
+PCA,boopi,event_f1,0.65
+VAE,composite,event_sensitivity,0.9
+VAE,composite,event_fp_per_24h,6.0
+VAE,composite,sample_sensitivity,0.8
